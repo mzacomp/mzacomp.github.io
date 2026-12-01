@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About · Mahsan Zare</title>
+<meta name="description" content="AI/ML engineer building clinical AI end to end, from AWS infrastructure to retrieval, LLM systems and evaluation.">
+<meta property="og:title" content="About · Mahsan Zare">
+<meta property="og:description" content="AI/ML engineer building clinical AI end to end, from AWS infrastructure to retrieval, LLM systems and evaluation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-gh" viewBox="0 0 24 24"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.82 1.19 3.08 0 4.41-2.7 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></symbol>
+  <symbol id="i-in" viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></symbol>
+</svg>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="badge">MZ</span><span class="full">Mahsan Zare</span></a>
+    <div class="nav-right">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+      </ul>
+      <div class="nav-btns">
+        <a class="btn btn-dark" href="https://github.com/mzacomp" target="_blank" rel="noopener"><svg class="icon"><use href="#i-gh"/></svg>GitHub</a>
+        <a class="btn btn-icon" href="https://www.linkedin.com/in/mahsanzare" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon"><use href="#i-in"/></svg></a>
+      </div>
+    </div>
+  </div>
+</nav>
+<header class="page-hero gridbg">
+  <div class="wrap about-hero">
+    <div>
+      <div class="kicker">About</div>
+      <h1 class="display">I build clinical AI end to end.</h1>
+      <p class="lede">I'm an AI/ML engineer working on oncology. I own the whole path: the cloud infrastructure that moves EHR data, the retrieval and LLM systems that reason over it, and the evaluation that tells us whether it works.</p>
+    </div>
+    <figure class="portrait reveal">
+      <img src="photo-bw.jpg" alt="Mahsan Zare">
+      <figcaption><span>Mahsan Zare</span><span class="mono">AI/ML Engineer</span></figcaption>
+    </figure>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><div class="kicker">Across the stack</div><h2>How I build</h2></div>
+    </div>
+    <div class="layers">
+      <div class="layer reveal">
+        <div class="num">01</div>
+        <div><h3>Cloud and infrastructure</h3><div class="lbl">AWS · IaC · CI/CD</div></div>
+        <div><p>I build the infrastructure clinical AI runs on. Event-driven services on AWS, defined as code and shipped through automated pipelines, with HIPAA requirements built in from the start.</p><div class="chips"><span>AWS</span><span>SST</span><span>Lambda</span><span>SQS</span><span>GitHub Actions</span><span>HIPAA</span></div></div>
+      </div>
+      <div class="layer reveal">
+        <div class="num">02</div>
+        <div><h3>Data and pipelines</h3><div class="lbl">EHR · documents · ontologies</div></div>
+        <div><p>I get messy clinical data into a usable shape. Structured and unstructured EHR extraction, PDF parsing and chunking, and mapping concepts to standard vocabularies.</p><div class="chips"><span>EHR extraction</span><span>PDF parsing</span><span>Chunking</span><span>ICD-10</span><span>LOINC</span><span>SNOMED-CT</span></div></div>
+      </div>
+      <div class="layer reveal">
+        <div class="num">03</div>
+        <div><h3>Retrieval</h3><div class="lbl">RAG · hybrid search</div></div>
+        <div><p>I design retrieval that respects clinical context. Hybrid lexical and semantic search, chunks classified by what they mean rather than only what they look like, and citations back to the source.</p><div class="chips"><span>BM25</span><span>Vector search</span><span>Pinecone</span><span>Chunk classification</span><span>Citation tracking</span></div></div>
+      </div>
+      <div class="layer reveal">
+        <div class="num">04</div>
+        <div><h3>LLM systems and agents</h3><div class="lbl">Bedrock · prompting · orchestration</div></div>
+        <div><p>I build multi-step LLM systems: prompt chains with routing and reconciliation layers, chain-of-thought strategies, custom agent orchestration and voice interfaces.</p><div class="chips"><span>AWS Bedrock</span><span>OpenAI</span><span>Prompt chaining</span><span>Chain of thought</span><span>Agents</span><span>Whisper</span><span>ElevenLabs</span></div></div>
+      </div>
+      <div class="layer reveal">
+        <div class="num">05</div>
+        <div><h3>Evaluation</h3><div class="lbl">LLM-as-judge · metrics</div></div>
+        <div><p>I don't ship what I can't measure. Judge LLMs, ground-truth test sets, precision, recall and F1, and keeping evaluation consistent once a system is in production.</p><div class="chips"><span>LLM-as-judge</span><span>Ground truth sets</span><span>Precision / recall / F1</span><span>Production eval</span></div></div>
+      </div>
+      <div class="layer reveal">
+        <div class="num">06</div>
+        <div><h3>Machine learning</h3><div class="lbl">Classical ML · deep learning</div></div>
+        <div><p>When an LLM isn't the right tool, I reach for classical models. Classification, text features and neural nets, compared honestly against each other.</p><div class="chips"><span>Python</span><span>scikit-learn</span><span>XGBoost</span><span>TF-IDF</span><span>MLP</span><span>Jupyter</span></div></div>
+      </div>
+      <div class="layer reveal">
+        <div class="num">07</div>
+        <div><h3>Applications</h3><div class="lbl">APIs · front end</div></div>
+        <div><p>I put models in front of people. APIs that serve them, and interfaces clinicians and counselors can actually use.</p><div class="chips"><span>FastAPI</span><span>React</span><span>TypeScript</span><span>Node.js</span><span>Streamlit</span></div></div>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--bg-2)">
+  <div class="wrap">
+    <div class="now-card reveal">
+      <div>
+        <div class="kicker">Currently building</div>
+        <h3>Clinical trial eligibility screening for oncology</h3>
+        <p>A prompt chaining system that screens patients against trial criteria across 11 cancer types, running in production on AWS Bedrock with biomarker extraction built in.</p>
+      </div>
+      <div>
+        <ul class="flow">
+          <li><span class="n">01</span><span class="t">Foundational</span><span class="d">shared criteria</span></li>
+          <li><span class="n">02</span><span class="t">Router</span><span class="d">picks the indication</span></li>
+          <li><span class="n">03</span><span class="t">Indication-specific</span><span class="d">cancer-type logic</span></li>
+          <li><span class="n">04</span><span class="t">Reconciliation</span><span class="d">one final answer</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="principle reveal">I care about systems that are <em>evaluated</em>, <em>explainable</em> to the people using them, and designed around <em>real workflows</em>, not just benchmarks.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head reveal"><div><div class="kicker">Education</div><h2>Training</h2></div></div>
+    <div class="edu reveal">
+      <div><div class="yr">Certificate</div><h4>UC Berkeley</h4><p>Machine Learning &amp; Artificial Intelligence</p></div>
+      <div><div class="yr">MPH</div><h4>Columbia University</h4><p>Health Data Science</p></div>
+      <div><div class="yr">BS</div><h4>UC Santa Cruz</h4><p>Molecular Biology</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="cta-card reveal">
+      <div>
+        <div class="kicker">Get in touch</div>
+        <h2>Let's build healthier systems together.</h2>
+        <p>Open to conversations about clinical AI, research collaborations and hard problems in health data.</p>
+      </div>
+      <div class="cta-links">
+        <a href="https://www.linkedin.com/in/mahsanzare" target="_blank" rel="noopener"><svg class="icon"><use href="#i-in"/></svg>linkedin.com/in/mahsanzare<span class="go">↗</span></a>
+        <a href="https://github.com/mzacomp" target="_blank" rel="noopener"><svg class="icon"><use href="#i-gh"/></svg>github.com/mzacomp<span class="go">↗</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr">2026</span> Mahsan Zare</span>
+    <span class="mono">mzacomp.github.io</span>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  const io = new IntersectionObserver((es) => es.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+  }), { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
